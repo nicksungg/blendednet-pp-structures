@@ -1,0 +1,262 @@
+[
+ {
+  "case": "case18_real",
+  "role": "control",
+  "C1_mm": 3130.565621890128,
+  "geometry": {
+   "C2/C1": 0.6910673197358846,
+   "C3/C1": 0.2021849057823419,
+   "C4/C1": 0.0858216631505638,
+   "B1/C1": 0.1934469864703715,
+   "B2/C1": 0.1558128357864916,
+   "B3/C1": 0.6723478721454739,
+   "X3/C1": 0.5537239225115627,
+   "S1": 50.19346509128809,
+   "S3": 22.0168742351234
+  },
+  "structure": {
+   "Skin Thickness": 0.0003,
+   "Spar Thickness": 0.0008,
+   "Rib Thickness": 0.0015,
+   "Fuselage Struct Thickness": 0.002,
+   "Fuselage Struct Width": 0.001,
+   "# of Ribs": 4,
+   "Front Spar Chord %": 0.3408884832635522,
+   "Rear Spar Chord %": 0.7432442959398031,
+   "Wingbox Cutout": 0.0321309572085738,
+   "# of Fuselage Spars": 3,
+   "# of Fuselage Ribs": 3
+  },
+  "flight_input": {
+   "Altitude": 0.0,
+   "Mach": 0.5,
+   "AOA": 2.958630718290806,
+   "KCAS_expected": 330.7392972175811
+  },
+  "floor": null,
+  "coverage": null,
+  "seed": null,
+  "selected_for": [],
+  "variables": null,
+  "wave": 1,
+  "reference_index": 210236,
+  "reference_candidate_id": "30308fcf78",
+  "recorded": {
+   "mass_kg": 54.77820792,
+   "payload_volume_m3": 1.086089688,
+   "fuel_volume_m3": 0.2603745461,
+   "stress_area20_max_mpa": 243.60250623177785,
+   "u": 0.7264488257408883,
+   "controlling": "skin"
+  },
+  "index": 216008
+ },
+ {
+  "case": "case29_band",
+  "role": "control",
+  "C1_mm": 3767.734670545906,
+  "geometry": {
+   "C2/C1": 0.7472957299090922,
+   "C3/C1": 0.2707588299363851,
+   "C4/C1": 0.0716168937273323,
+   "B1/C1": 0.1689108532853424,
+   "B2/C1": 0.0628258592914789,
+   "B3/C1": 0.4831765460316091,
+   "X3/C1": 0.5217800160869956,
+   "S1": 53.81811173632741,
+   "S3": 30.855900216847655
+  },
+  "structure": {
+   "Skin Thickness": 0.0003,
+   "Spar Thickness": 0.0008,
+   "Rib Thickness": 0.0015,
+   "Fuselage Struct Thickness": 0.002,
+   "Fuselage Struct Width": 0.001,
+   "# of Ribs": 14,
+   "Front Spar Chord %": 0.3254699067212641,
+   "Rear Spar Chord %": 0.6596138013526798,
+   "Wingbox Cutout": 0.0204204780608415,
+   "# of Fuselage Spars": 4,
+   "# of Fuselage Ribs": 11
+  },
+  "flight_input": {
+   "Altitude": 8.01565172150731,
+   "Mach": 0.4109385728836059,
+   "AOA": 8.840941533446312,
+   "KCAS_expected": 235.4460760633177
+  },
+  "floor": null,
+  "coverage": null,
+  "seed": null,
+  "selected_for": [],
+  "variables": null,
+  "wave": 1,
+  "reference_index": 205549,
+  "reference_candidate_id": "a8e340a8c3",
+  "recorded": {
+   "mass_kg": 100.1930492,
+   "payload_volume_m3": 1.751386259,
+   "fuel_volume_m3": 0.2847690219,
+   "stress_area20_max_mpa": 235.32467125094968,
+   "u": 0.7017634331539255,
+   "controlling": "skin"
+  },
+  "index": 216019
+ },
+ {
+  "case": "case23_band",
+  "role": "control",
+  "C1_mm": 3639.021517243236,
+  "geometry": {
+   "C2/C1": 0.6651789017952979,
+   "C3/C1": 0.1943226317130029,
+   "C4/C1": 0.06612309535034,
+   "B1/C1": 0.1551501937210559,
+   "B2/C1": 0.0811422146856784,
+   "B3/C1": 0.386038436833769,
+   "X3/C1": 0.5555588828865439,
+   "S1": 53.20196649059653,
+   "S3": 34.252909403294325
+  },
+  "structure": {
+   "Skin Thickness": 0.0003,
+   "Spar Thickness": 0.0008,
+   "Rib Thickness": 0.0015,
+   "Fuselage Struct Thickness": 0.002,
+   "Fuselage Struct Width": 0.001,
+   "# of Ribs": 7,
+   "Front Spar Chord %": 0.25,
+   "Rear Spar Chord %": 0.65,
+   "Wingbox Cutout": 0.025,
+   "# of Fuselage Spars": 7,
+   "# of Fuselage Ribs": 5
+  },
+  "flight_input": {
+   "Altitude": 24.234445057809356,
+   "Mach": 0.3300448327790946,
+   "AOA": 4.663516283035278,
+   "KCAS_expected": 136.43192338875988
+  },
+  "floor": null,
+  "coverage": null,
+  "seed": null,
+  "selected_for": [],
+  "variables": null,
+  "wave": 1,
+  "reference_index": 1023,
+  "reference_candidate_id": "288eb29cd9",
+  "recorded": {
+   "mass_kg": 68.31337441,
+   "payload_volume_m3": 1.334871212,
+   "fuel_volume_m3": 0.1969016506,
+   "stress_area20_max_mpa": 42.06310202695701,
+   "u": 0.1254366859650805,
+   "controlling": "skin"
+  },
+  "index": 216013
+ },
+ {
+  "case": "case31_band",
+  "role": "control",
+  "C1_mm": 3403.209945652634,
+  "geometry": {
+   "C2/C1": 0.5899293839931489,
+   "C3/C1": 0.2739571526832879,
+   "C4/C1": 0.0738226935826242,
+   "B1/C1": 0.1375489506870508,
+   "B2/C1": 0.0759596718009561,
+   "B3/C1": 0.3526093323715031,
+   "X3/C1": 0.5708313083741814,
+   "S1": 40.29588429257274,
+   "S3": 37.84227918833494
+  },
+  "structure": {
+   "Skin Thickness": 0.0003,
+   "Spar Thickness": 0.0008,
+   "Rib Thickness": 0.0015,
+   "Fuselage Struct Thickness": 0.002,
+   "Fuselage Struct Width": 0.001,
+   "# of Ribs": 12,
+   "Front Spar Chord %": 0.2907796122133732,
+   "Rear Spar Chord %": 0.6889344923198224,
+   "Wingbox Cutout": 0.0240943448618054,
+   "# of Fuselage Spars": 12,
+   "# of Fuselage Ribs": 7
+  },
+  "flight_input": {
+   "Altitude": 20.207693465054035,
+   "Mach": 0.2457742390222847,
+   "AOA": 7.567972265183926,
+   "KCAS_expected": 110.22254725870386
+  },
+  "floor": null,
+  "coverage": null,
+  "seed": null,
+  "selected_for": [],
+  "variables": null,
+  "wave": 1,
+  "reference_index": 205676,
+  "reference_candidate_id": "880ec3bd23",
+  "recorded": {
+   "mass_kg": 62.5206085,
+   "payload_volume_m3": 0.8677129025,
+   "fuel_volume_m3": 0.1707370205,
+   "stress_area20_max_mpa": 5.771507609807606,
+   "u": 0.017211255297636997,
+   "controlling": "fuselage"
+  },
+  "index": 216021
+ },
+ {
+  "case": "case26_band",
+  "role": "control",
+  "C1_mm": 3730.878354050219,
+  "geometry": {
+   "C2/C1": 0.6266945911571384,
+   "C3/C1": 0.2615158908255398,
+   "C4/C1": 0.0683445349987596,
+   "B1/C1": 0.1852961050346493,
+   "B2/C1": 0.1491146056447178,
+   "B3/C1": 0.6473352409433573,
+   "X3/C1": 0.605674095870927,
+   "S1": 49.14473714306951,
+   "S3": 28.661652710288763
+  },
+  "structure": {
+   "Skin Thickness": 0.0003,
+   "Spar Thickness": 0.0008,
+   "Rib Thickness": 0.0015,
+   "Fuselage Struct Thickness": 0.002,
+   "Fuselage Struct Width": 0.001,
+   "# of Ribs": 14,
+   "Front Spar Chord %": 0.268092898465693,
+   "Rear Spar Chord %": 0.6670497646555305,
+   "Wingbox Cutout": 0.0148354694992303,
+   "# of Fuselage Spars": 4,
+   "# of Fuselage Ribs": 3
+  },
+  "flight_input": {
+   "Altitude": 34.61654283106327,
+   "Mach": 0.1603359438944608,
+   "AOA": 5.523581422865391,
+   "KCAS_expected": 52.11542656178668
+  },
+  "floor": null,
+  "coverage": null,
+  "seed": null,
+  "selected_for": [],
+  "variables": null,
+  "wave": 1,
+  "reference_index": 205668,
+  "reference_candidate_id": "2ae4808537",
+  "recorded": {
+   "mass_kg": 110.1913942,
+   "payload_volume_m3": 1.644544493,
+   "fuel_volume_m3": 0.4221109675,
+   "stress_area20_max_mpa": 2.6989210611581376,
+   "u": 0.008048472349378144,
+   "controlling": "fuselage"
+  },
+  "index": 216016
+ }
+]

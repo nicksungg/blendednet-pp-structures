@@ -1,0 +1,102 @@
+column,table,group,unit,description
+index,both,id,,"Run index. 0-13301: first campaign. 200001 and above: later runs (2000xx-2040xx search optima, probes, controls and resubmissions; 2050xx-2069xx and 2100xx planform coverage; 208xxx-213xxx optima and restarts of earlier searches and their reference repeats; 214xxx-215xxx sizing variation; 2160xx reference repeats of candidate cases, then from 216026 the optima of the paper's search)"
+candidate_id,both,id,,Content hash of the design
+parent_id,analyzed,provenance,,candidate_id of the analyzed parent for adaptive lanes; empty for Sobol exploration
+stream,both,provenance,,"Sampling stream as named in the paper: exploration, planform_coverage, load_refinement, sizing_refinement, layout_variation, sizing_variation, search_infill, external_trial; verification marks search optima analyzed after the final surrogate was trained"
+lane,both,provenance,,"Rule that proposed the design: the first campaign's sampling lanes (sobol_exploration, thickness_variant_early, thickness_to_target_u, load_dynamic_pressure, layout_variation, matched_wing_ribs, factory_trial) and, for later runs, planform_coverage_stage1 / _sizing / _load_push, sizing_one_at_a_time / _sobol / _random (one sizing dimension raised alone on a base design, or five independent multiples), probe, search_optimum, search_optimum_restart, reference_repeat"
+role,both,provenance,,"For the later runs: dataset (planform coverage and sizing variation), probe, optimum (proposed by a search), control (repeat of a reference design); empty for the first campaign"
+case,both,provenance,,"Flight condition and reference of a probe, optimum, control or sizing variation run. The five benchmark cases of the paper are case18_real, case29_band, case23_band, case31_band and case26_band (optimization/cases.json); other names are cases of method development and candidate cases. 'campaign' for planform coverage, 'random' for random sizing variation"
+campaign,analyzed,provenance,,"Bookkeeping of planform coverage and sizing variation runs (JSON): stage, planform number, flight regime, sizing or load-push parent and target, the dimension varied and the sizing multiples"
+strategy,analyzed,provenance,,Controller strategy string (lane plus thickness factor)
+policy_version,analyzed,provenance,,Sampling policy that proposed the design (v22.0 ... v22.12)
+sobol_index,analyzed,provenance,,Point of the scrambled Sobol sequence the design (or its root) came from
+target_utilization,analyzed,provenance,,"Stress utilization the adaptive lane aimed at (a request, not a label)"
+created_at,analyzed,provenance,UTC,When the controller proposed the design
+shape_key,both,provenance,,Hash of C1 + 9 planform inputs (outer shape only)
+layout_varied,analyzed,provenance,,"True if front/rear spar chord, wingbox cutout or fuselage spar count differ from the baseline layout (v22.12+)"
+finished_at,analyzed,execution,UTC,When the run finished
+infra_retries,analyzed,execution,,Infrastructure retries used (max 2); a design is never changed on retry
+C1_mm,both,input: planform,mm,"Root chord (overall scale), 2500-4000, sampled linearly"
+c2_over_c1,both,input: planform,,"Chord ratio, station 2 / root, 0.55-0.85"
+c3_over_c1,both,input: planform,,"Chord ratio, station 3 / root, 0.18-0.28"
+c4_over_c1,both,input: planform,,"Chord ratio, tip / root, 0.06-0.09"
+b1_over_c1,both,input: planform,,"Span-fraction parameter 1, 0.10-0.20"
+b2_over_c1,both,input: planform,,"Span-fraction parameter 2, 0.05-0.20"
+b3_over_c1,both,input: planform,,"Span-fraction parameter 3, 0.35-0.70"
+x3_over_c1,both,input: planform,,"Outboard break streamwise fraction, 0.50-0.65"
+s1,both,input: planform,deg,"Inboard sweep angle, 40-60"
+s3,both,input: planform,deg,"Outboard sweep angle, 20-40"
+altitude_kft,both,input: flight,kft,"Altitude, 0-40"
+mach,both,input: flight,,"Mach number, 0.05-0.5"
+aoa_deg,both,input: flight,deg,"Angle of attack, -8 to 16"
+kcas_kt,both,input: flight,kt,"Calibrated airspeed passed to nTop, derived from altitude and Mach (flightcondition)"
+reynolds,analyzed,input: flight,,"Reynolds number on C1, derived"
+front_spar_chord_frac,both,input: structure,,"Front spar chord fraction; 0.25 fixed until v22.12, then 0.25-0.35"
+rear_spar_chord_frac,both,input: structure,,"Rear spar chord fraction; 0.65 fixed until v22.12, then 0.55-0.75"
+wingbox_cutout,both,input: structure,,"Wingbox cutout; 0.025 fixed until v22.12, then 0.01-0.05 (nTop input, fraction of C1 (physical mm = value x C1_mm))"
+n_of_ribs,both,input: structure,count,"Wing ribs, 3-14"
+n_of_fuselage_ribs,both,input: structure,count,"Fuselage ribs, odd 3-11; 5 until v22.12"
+n_of_fuselage_spars,both,input: structure,count,"Fuselage spars, 3-12; 7 until v22.12"
+skin_thickness,both,input: structure,frac of C1,"Skin thickness, 0.0003-0.005; nTop input, fraction of C1 (physical mm = value x C1_mm)"
+spar_thickness,both,input: structure,frac of C1,"Spar thickness, 0.0008-0.008; nTop input, fraction of C1 (physical mm = value x C1_mm)"
+rib_thickness,both,input: structure,frac of C1,"Rib thickness, 0.0015-0.015; nTop input, fraction of C1 (physical mm = value x C1_mm)"
+fuselage_struct_thickness,both,input: structure,frac of C1,"Fuselage structure thickness, 0.002-0.025; nTop input, fraction of C1 (physical mm = value x C1_mm)"
+fuselage_struct_width,both,input: structure,frac of C1,"Fuselage structure width, 0.001-0.015; nTop input, fraction of C1 (physical mm = value x C1_mm)"
+c2_mm,analyzed,derived dimension,mm,C2 = C2/C1 x C1
+c3_mm,analyzed,derived dimension,mm,C3
+c4_mm,analyzed,derived dimension,mm,C4
+b1_mm,analyzed,derived dimension,mm,B1
+b2_mm,analyzed,derived dimension,mm,B2
+b3_mm,analyzed,derived dimension,mm,B3
+x3_mm,analyzed,derived dimension,mm,X3
+skin_thickness_mm,analyzed,derived dimension,mm,Skin thickness
+spar_thickness_mm,analyzed,derived dimension,mm,Spar thickness
+rib_thickness_mm,analyzed,derived dimension,mm,Rib thickness
+fuselage_struct_thickness_mm,analyzed,derived dimension,mm,Fuselage structure thickness
+fuselage_struct_width_mm,analyzed,derived dimension,mm,Fuselage structure width
+wingbox_cutout_mm,analyzed,derived dimension,mm,Wingbox cutout
+mesh_growth,analyzed,fixed setting,,"Skin mesh growth rate, 1.1 for every production run"
+mass_kg,analyzed,label,kg,"nTop ""Aircraft Empty Weight"": modeled airframe mass, all 7075-T6, excluding the 70 kg payload"
+max_displacement_mm,analyzed,label,mm,"nTop ""Max Displacement"" under the fixed load case"
+left_root_to_tip_mm,analyzed,label,mm,Left wing root-to-tip deflection
+right_root_to_tip_mm,analyzed,label,mm,Right wing root-to-tip deflection
+stress_area20_max_mpa,analyzed,label,MPa,Primary stress label: largest component von Mises stress averaged over a 20 mm radius disc around the component peak
+controlling_component,analyzed,label,,"Component giving stress_area20_max_mpa: spar, fuselage, skin or ribs"
+u_area20,analyzed,label,,stress_area20_max_mpa / 335.33 MPa (503 MPa yield / safety factor 1.5); u >= 1 exceeds the allowable
+stress_fuselage_r5_mpa,analyzed,label,MPa,Area-mean stress of the fuselage over a 5 mm radius disc around its peak
+stress_fuselage_r10_mpa,analyzed,label,MPa,Area-mean stress of the fuselage over a 10 mm radius disc around its peak
+stress_fuselage_r20_mpa,analyzed,label,MPa,Area-mean stress of the fuselage over a 20 mm radius disc around its peak
+stress_ribs_r5_mpa,analyzed,label,MPa,Area-mean stress of the ribs over a 5 mm radius disc around its peak
+stress_ribs_r10_mpa,analyzed,label,MPa,Area-mean stress of the ribs over a 10 mm radius disc around its peak
+stress_ribs_r20_mpa,analyzed,label,MPa,Area-mean stress of the ribs over a 20 mm radius disc around its peak
+stress_skin_r5_mpa,analyzed,label,MPa,Area-mean stress of the skin over a 5 mm radius disc around its peak
+stress_skin_r10_mpa,analyzed,label,MPa,Area-mean stress of the skin over a 10 mm radius disc around its peak
+stress_skin_r20_mpa,analyzed,label,MPa,Area-mean stress of the skin over a 20 mm radius disc around its peak
+stress_spar_r5_mpa,analyzed,label,MPa,Area-mean stress of the spar over a 5 mm radius disc around its peak
+stress_spar_r10_mpa,analyzed,label,MPa,Area-mean stress of the spar over a 10 mm radius disc around its peak
+stress_spar_r20_mpa,analyzed,label,MPa,Area-mean stress of the spar over a 20 mm radius disc around its peak
+raw_peak_mpa,analyzed,label (diagnostic),MPa,"Pointwise global peak from the raw stress export; dominated by singularities at joints, not a strength label"
+u_raw_peak,analyzed,label (diagnostic),,raw_peak_mpa / 335.33 MPa
+raw_peak_fuselage_mpa,analyzed,label (diagnostic),MPa,Pointwise peak stress in the fuselage
+raw_peak_ribs_mpa,analyzed,label (diagnostic),MPa,Pointwise peak stress in the ribs
+raw_peak_skin_mpa,analyzed,label (diagnostic),MPa,Pointwise peak stress in the skin
+raw_peak_spar_mpa,analyzed,label (diagnostic),MPa,Pointwise peak stress in the spar
+avg_stress_1k_max_points_mpa,analyzed,label (diagnostic),MPa,"nTop ""Average Stress of 1k Max Points"""
+payload_volume_m3,analyzed,label,m^3,"nTop ""Payload Volume"" (reported in mm^3, converted)"
+fuel_volume_m3,analyzed,label,m^3,"nTop ""Fuel Volume"" (reported in mm^3, converted)"
+fe_model_dof,analyzed,label,count,Degrees of freedom of the FE model
+solver_elapsed_s,analyzed,cost,s,nTop notebook wall time (mesh + solve + export)
+analysis_elapsed_s,analyzed,cost,s,"Post-processing (area stress, hotspots) wall time"
+peak_memory_gib,analyzed,cost,GiB,Peak resident memory of the nTop process
+mesh_validation,analyzed,caveat,,NOT_INDIVIDUALLY_VALIDATED for every run: no per-sample mesh-convergence check
+split_spar_shape_at_baseline,analyzed,caveat,,"Outer shape whose spar mesh splits into pieces at front spar chord 0.25, and this run uses 0.25; treat a high spar label on such a run with care. Empty for planforms that were never run at 0.25"
+spar_pieces_checked,analyzed,caveat,count,Number of connected pieces of the spar shell mesh where it was measured (1 = intact); empty if not checked
+review_flags_20261030,analyzed,caveat,,"Flags from the 2026-10-30 results review (review only, no exclusion)"
+compute_host,both,execution,,"Where the run was solved: cluster_a/b/c are three accounts on one Slurm cluster, workstation_a/b two Ubuntu workstations. The skin remesh is reproducible within the cluster but differs on the workstations for identical inputs"
+in_training_table,analyzed,split,,"True for the 13,989 runs of the final surrogate's training table; False for runs analyzed afterwards (verification of the search optima, and sizing variation runs that finished after the table was frozen)"
+final_model_split,analyzed,split,,"Split of the final surrogate, grouped by structural design: train, calibration or test; empty for runs outside the training table"
+state,failed,outcome,,"FAILED, RESOURCE_FAILED, WORKER_ERROR, ... (failed_runs.csv only)"
+failure_class,failed,outcome,,"native_crash_after_fe_model (rc 139/-11), ntop_block_error (an nTop block failed, see failure_block), preemption_restart_limit, scheduler_CANCELLED (ORCD purge 2026-11-11), scheduler_TIMEOUT, ..."
+failure_block,failed,outcome,,"nTop block named in the first error line (Mesh_55, Mesh_59, Profile_37, Mesh_65, Scalar Field_0, ...)"
+failure_detail,failed,outcome,,"First nTop error line, or last worker error line"
+native_returncode,failed,outcome,,"nTop process exit code (0 ok, 72 nTop error, 139/-11 segfault)"

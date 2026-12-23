@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+RUN/
+RUNS/
+*.joblib
+*.lic
+*.pem
+*.key
+*.tmp

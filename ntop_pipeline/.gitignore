@@ -1,0 +1,12 @@
+# Run outputs stay out of the repo
+RUNS/
+*.log
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+
+# Licenses and credentials
+*.lic
+*.pem
+*.key

@@ -1,0 +1,581 @@
+{
+ "settings": 125,
+ "designs": 31,
+ "design_states": {
+  "analyzed": 26,
+  "failure": 5
+ },
+ "outcomes": {
+  "pass": 107,
+  "failure": 9,
+  "volume": 6,
+  "stress": 3
+ },
+ "failure_blocks": {
+  "solver crash": 5
+ },
+ "failures_by_case": {
+  "1": 1,
+  "2": 4
+ },
+ "margin_0.5": {
+  "settings": 25,
+  "pass": 21,
+  "stress": 1,
+  "volume": 1,
+  "failure": 2,
+  "analyzed": 23,
+  "bounds_held": 5
+ },
+ "margin_0.8": {
+  "settings": 25,
+  "pass": 22,
+  "stress": 1,
+  "volume": 1,
+  "failure": 1,
+  "analyzed": 24,
+  "bounds_held": 11
+ },
+ "margin_0.9": {
+  "settings": 25,
+  "pass": 20,
+  "stress": 1,
+  "volume": 1,
+  "failure": 3,
+  "analyzed": 22,
+  "bounds_held": 10
+ },
+ "margin_0.95": {
+  "settings": 25,
+  "pass": 23,
+  "stress": 0,
+  "volume": 2,
+  "failure": 0,
+  "analyzed": 25,
+  "bounds_held": 15
+ },
+ "margin_0.975": {
+  "settings": 25,
+  "pass": 21,
+  "stress": 0,
+  "volume": 1,
+  "failure": 3,
+  "analyzed": 22,
+  "bounds_held": 16
+ },
+ "margin_all": {
+  "settings": 125,
+  "pass": 107,
+  "stress": 3,
+  "volume": 6,
+  "failure": 9,
+  "analyzed": 116,
+  "bounds_held": 57
+ },
+ "best_case18_real": {
+  "case": 1,
+  "run": 216027,
+  "mass": 52.84095154,
+  "vs_ref_pct": -3.536545742477082,
+  "u": 0.4507384234373023,
+  "ctrl": "spar",
+  "pred_mass": 55.29869270082576,
+  "changed_shape": true,
+  "max_coverage": 0.975,
+  "min_floor": 0.8,
+  "multiples": {
+   "m_skin_thickness": 1.0,
+   "m_spar_thickness": 1.0,
+   "m_rib_thickness": 1.0,
+   "m_fuselage_struct_thickness": 1.0,
+   "m_fuselage_struct_width": 1.0
+  },
+  "chord_m": 3.2126226127147675,
+  "span_m": 5.103437727156059,
+  "layout": [
+   3,
+   4,
+   5
+  ],
+  "ref": {
+   "mass": 54.77820792,
+   "u": 0.7264488257408883,
+   "u_repeat": 0.5934417081774069,
+   "mass_repeat": 55.02115559,
+   "chord_m": 3.130565621890128,
+   "span_m": 6.396419854308784,
+   "layout": [
+    4,
+    3,
+    3
+   ],
+   "control": 216008
+  },
+  "vp_rel": 0.9960991886334898,
+  "vf_rel": 0.9002426704566419,
+  "ld_rel": 0.9305810077730651
+ },
+ "best_case29_band": {
+  "case": 2,
+  "run": 216047,
+  "mass": 76.29654226,
+  "vs_ref_pct": -23.85046381041771,
+  "u": 0.38874851311051234,
+  "ctrl": "spar",
+  "pred_mass": 72.11012539387212,
+  "changed_shape": true,
+  "max_coverage": 0.95,
+  "min_floor": 0.85,
+  "multiples": {
+   "m_skin_thickness": 1.0,
+   "m_spar_thickness": 1.0,
+   "m_rib_thickness": 1.0,
+   "m_fuselage_struct_thickness": 1.2,
+   "m_fuselage_struct_width": 1.0
+  },
+  "chord_m": 3.484535847324878,
+  "span_m": 6.745017913081733,
+  "layout": [
+   3,
+   11,
+   5
+  ],
+  "ref": {
+   "mass": 100.1930492,
+   "u": 0.7017634331539255,
+   "u_repeat": 0.6295703804912482,
+   "mass_repeat": 100.3106075,
+   "chord_m": 3.767734670545906,
+   "span_m": 5.387206941783869,
+   "layout": [
+    14,
+    4,
+    11
+   ],
+   "control": 216019
+  },
+  "vp_rel": 0.96027322833986,
+  "vf_rel": 1.2853303201937922,
+  "ld_rel": 1.0308890320081365
+ },
+ "best_case23_band": {
+  "case": 3,
+  "run": 216038,
+  "mass": 59.64506485,
+  "vs_ref_pct": -12.689037300331474,
+  "u": 0.16424804480888003,
+  "ctrl": "spar",
+  "pred_mass": 58.65014199275869,
+  "changed_shape": true,
+  "max_coverage": 0.975,
+  "min_floor": 0.9,
+  "multiples": {
+   "m_skin_thickness": 1.0,
+   "m_spar_thickness": 1.0,
+   "m_rib_thickness": 1.0,
+   "m_fuselage_struct_thickness": 1.0,
+   "m_fuselage_struct_width": 1.0
+  },
+  "chord_m": 3.313033523969352,
+  "span_m": 5.688175703400981,
+  "layout": [
+   3,
+   4,
+   5
+  ],
+  "ref": {
+   "mass": 68.31337441,
+   "u": 0.1254366859650805,
+   "u_repeat": 0.13410385380549916,
+   "mass_repeat": 69.56695635,
+   "chord_m": 3.639021517243236,
+   "span_m": 4.529350673348723,
+   "layout": [
+    7,
+    7,
+    5
+   ],
+   "control": 216013
+  },
+  "vp_rel": 1.002259407479079,
+  "vf_rel": 1.4095596662306495,
+  "ld_rel": 0.9145504643457455
+ },
+ "best_case31_band": {
+  "case": 4,
+  "run": 216056,
+  "mass": 35.02665567,
+  "vs_ref_pct": -43.9758241156594,
+  "u": 0.03532886292066036,
+  "ctrl": "spar",
+  "pred_mass": 38.165414755173074,
+  "changed_shape": true,
+  "max_coverage": 0.975,
+  "min_floor": 0.97,
+  "multiples": {
+   "m_skin_thickness": 1.0,
+   "m_spar_thickness": 1.0,
+   "m_rib_thickness": 1.0,
+   "m_fuselage_struct_thickness": 1.0,
+   "m_fuselage_struct_width": 1.0
+  },
+  "chord_m": 2.933705983683467,
+  "span_m": 4.180714253690516,
+  "layout": [
+   4,
+   5,
+   5
+  ],
+  "ref": {
+   "mass": 62.5206085,
+   "u": 0.017211255297636997,
+   "u_repeat": 0.03380924501733286,
+   "mass_repeat": 62.51619894,
+   "chord_m": 3.403209945652634,
+   "span_m": 3.8532365087808267,
+   "layout": [
+    12,
+    12,
+    7
+   ],
+   "control": 216021
+  },
+  "vp_rel": 0.9738545259213776,
+  "vf_rel": 1.0381253074519945,
+  "ld_rel": 1.0177916510966363
+ },
+ "best_case26_band": {
+  "case": 5,
+  "run": 216041,
+  "mass": 82.7614126,
+  "vs_ref_pct": -24.89303434187785,
+  "u": 0.006146509390232262,
+  "ctrl": "spar",
+  "pred_mass": 82.13279238012422,
+  "changed_shape": true,
+  "max_coverage": 0.975,
+  "min_floor": 0.85,
+  "multiples": {
+   "m_skin_thickness": 1.0,
+   "m_spar_thickness": 1.0,
+   "m_rib_thickness": 1.0,
+   "m_fuselage_struct_thickness": 1.2,
+   "m_fuselage_struct_width": 1.0
+  },
+  "chord_m": 3.56462865928188,
+  "span_m": 7.063647176820145,
+  "layout": [
+   7,
+   7,
+   5
+  ],
+  "ref": {
+   "mass": 110.1913942,
+   "u": 0.008048472349378144,
+   "u_repeat": 0.00814105344378004,
+   "mass_repeat": 110.1914376,
+   "chord_m": 3.730878354050219,
+   "span_m": 7.325549440171312,
+   "layout": [
+    14,
+    4,
+    3
+   ],
+   "control": 216016
+  },
+  "vp_rel": 1.0804332911411234,
+  "vf_rel": 0.924778231449293,
+  "ld_rel": 0.9126017923727021
+ },
+ "new_designs": {
+  "n": 26,
+  "mass_median_abs_err_pct": 4.383175120275807,
+  "mass_bias_pct": 1.9279550986932903,
+  "mass_err_range_pct": [
+   -8.063735448414878,
+   8.961058442874403
+  ],
+  "vp_median_abs_err_pct": 1.8714379698756223,
+  "vf_median_abs_err_pct": 1.5615732996032639,
+  "vf_err_range_pct": [
+   -12.738990994157984,
+   8.315862894281212
+  ],
+  "stress_pass": 25,
+  "changed_shape": 20,
+  "largest_stress_pred_over_fe_by_case": {
+   "1": 1.1416433395192174,
+   "2": 0.39606815227168835,
+   "3": 0.41977969475684374,
+   "4": 0.5904635319547368,
+   "5": 2.2034833920485015
+  },
+  "largest_stress_abs_err_pct": 53.677834093754996
+ },
+ "controls": {
+  "case18_real": {
+   "index": 216008,
+   "u": 0.5934417081774069,
+   "mass": 55.02115559,
+   "recorded_u": 0.7264488257408883
+  },
+  "case29_band": {
+   "index": 216019,
+   "u": 0.6295703804912482,
+   "mass": 100.3106075,
+   "recorded_u": 0.7017634331539255
+  },
+  "case23_band": {
+   "index": 216013,
+   "u": 0.13410385380549916,
+   "mass": 69.56695635,
+   "recorded_u": 0.1254366859650805
+  },
+  "case31_band": {
+   "index": 216021,
+   "u": 0.03380924501733286,
+   "mass": 62.51619894,
+   "recorded_u": 0.017211255297636997
+  },
+  "case26_band": {
+   "index": 216016,
+   "u": 0.00814105344378004,
+   "mass": 110.1914376,
+   "recorded_u": 0.008048472349378144
+  }
+ },
+ "search": {
+  "settings_changed_shape": 101,
+  "planforms": 18,
+  "planforms_by_case": {
+   "1": 5,
+   "3": 4,
+   "5": 4,
+   "2": 4,
+   "4": 1
+  },
+  "settings_at_lower_bounds": 65,
+  "designs_unequal": 12,
+  "settings_unequal": 60,
+  "raised_dimensions": {
+   "rib_thickness": 5,
+   "fuselage_struct_width": 1,
+   "fuselage_struct_thickness": 5,
+   "spar_thickness": 2
+  },
+  "largest_multiple": 2.0,
+  "designs_two_raised": 1,
+  "predicted_below_reference": 114,
+  "predicted_below_by_floor": {
+   "0.8": 24,
+   "0.85": 24,
+   "0.9": 22,
+   "0.95": 22,
+   "0.97": 22
+  },
+  "predicted_below_by_case": {
+   "1": 14,
+   "2": 25,
+   "3": 25,
+   "4": 25,
+   "5": 25
+  },
+  "margin_spread_pct": [
+   0.0,
+   8.480422365174993
+  ],
+  "margin_spread_by_case": {
+   "1": [
+    2.478086602744649,
+    8.480422365174993
+   ],
+   "3": [
+    0.0,
+    0.0
+   ],
+   "5": [
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.12589846652906267,
+    5.206952728538923
+   ],
+   "4": [
+    0.0,
+    0.0
+   ]
+  },
+  "largest_predicted_reduction": {
+   "pct": 39.14698661026308,
+   "case": 4,
+   "floor": 0.8
+  }
+ },
+ "violations": {
+  "stress_settings": 3,
+  "stress_designs": [
+   216044
+  ],
+  "stress_u": [
+   1.1489075351087232
+  ],
+  "stress_levels": [
+   0.5,
+   0.8,
+   0.9
+  ],
+  "stress_also_volume": 0,
+  "volume_settings": 6,
+  "volume_designs": [
+   216033,
+   216037
+  ],
+  "volume_shortfall_pct": [
+   0.04146393956765415,
+   7.633488848557402
+  ],
+  "predicted_above_floor_pct": [
+   0.04758357902752142,
+   0.9208541838899853
+  ]
+ },
+ "text_details": {
+  "violation": 216044,
+  "same_floor_passing": [
+   216045,
+   216046
+  ],
+  "reference_planform_design": 216050,
+  "heavy_reference_cases": [
+   2,
+   4,
+   5
+  ],
+  "repeat_mass_max_pct": 1.8350461396860807
+ },
+ "macros": {
+  "ValSettings": 125,
+  "ValDesigns": 31,
+  "ValAnalyzed": 26,
+  "ValFailureDesigns": 5,
+  "ValPass": 107,
+  "ValStress": 3,
+  "ValVolume": 6,
+  "ValFailure": 9,
+  "ValDone": 116,
+  "ValPassRate": "92",
+  "ValVerifiedPct": "86",
+  "ValBoundsHeld": 57,
+  "ValBoundsOf": 116,
+  "ValStressDesigns": "one",
+  "ValStressU": "1.15",
+  "ValStressLevels": "0.5, 0.8, and 0.9",
+  "ValVolumeDesigns": "two",
+  "ValVolShortLo": "0.0",
+  "ValVolShortHi": "8",
+  "ValVolPredOver": "1",
+  "ValFailWorstCase": 2,
+  "ValFailWorstCount": "four",
+  "ValMassErr": "4.4",
+  "ValMassBias": "+1.9",
+  "ValMassErrLo": "$-$8.1",
+  "ValMassErrHi": "9.0",
+  "ValVpErr": "1.9",
+  "ValVfErr": "1.6",
+  "ValStressErr": "54",
+  "ValStressRatioOne": "1.14",
+  "ValStressRatioTwo": "0.40",
+  "ValStressRatioThree": "0.42",
+  "ValStressRatioFour": "0.59",
+  "ValStressRatioFive": "2.20",
+  "ValChangedSettings": 101,
+  "ValPlanforms": 18,
+  "ValAtMinSettings": 65,
+  "ValUnequalDesigns": 12,
+  "ValUnequalSettings": 60,
+  "ValLargestMultiple": "2.0",
+  "ValBelowRef": 114,
+  "ValBelowLowFloor": 24,
+  "ValBelowHighFloor": 22,
+  "ValMarginSpreadLo": "0",
+  "ValMarginSpreadHi": "8",
+  "ValLargestPredicted": "39",
+  "ValLargestPredictedCase": 4,
+  "ValLargestPredictedFloor": "0.80",
+  "ValGainLo": "3.5",
+  "ValGainHi": "44.0",
+  "ValGainList": "3.5, 23.9, 12.7, 44.0, and 24.9",
+  "ValGainOne": "3.5",
+  "ValGainTwo": "23.9",
+  "ValGainThree": "12.7",
+  "ValGainFour": "44.0",
+  "ValGainFive": "24.9",
+  "ValBestMassOne": "52.8",
+  "ValBestMassTwo": "76.3",
+  "ValBestMassThree": "59.6",
+  "ValBestMassFour": "35.0",
+  "ValBestMassFive": "82.8",
+  "ValRefMassOne": "54.8",
+  "ValRefMassTwo": "100.2",
+  "ValRefMassThree": "68.3",
+  "ValRefMassFour": "62.5",
+  "ValRefMassFive": "110.2",
+  "ValRepeatUOne": "0.59",
+  "ValRepeatUTwo": "0.63",
+  "ValRepeatUThree": "0.13",
+  "ValRepeatUFour": "0.03",
+  "ValRepeatUFive": "0.01",
+  "ValLightUMax": "0.27",
+  "ValConstraintSum": 9,
+  "ValNotBelow": 11,
+  "ValChangedDesigns": 20,
+  "ValRaisedRib": "five",
+  "ValRaisedDepth": "five",
+  "ValRaisedSpar": "two",
+  "ValRaisedFrameThickness": "one",
+  "ValTwoRaised": "one",
+  "ValViolPredU": "0.41",
+  "ValViolRibs": 3,
+  "ValViolBodyRibs": 3,
+  "ValViolSpan": "6.65",
+  "ValSameFloorULo": "0.80",
+  "ValSameFloorUHi": "0.95",
+  "ValSameFloorRibs": 5,
+  "ValThinMass": "79.1",
+  "ValThinU": "0.93",
+  "ValThinSkinPred": "120",
+  "ValThinSkinFE": "311",
+  "ValThinRibs": 5,
+  "ValThinBodyRibs": 3,
+  "ValRefSkin": "235",
+  "ValRefSkinRepeat": "211",
+  "ValRefTwoRibs": 14,
+  "ValRefTwoBodyRibs": 11,
+  "ValRefTwoBodySpars": 4,
+  "ValBestTwoRibs": 3,
+  "ValBestTwoBodySpars": 11,
+  "ValBestTwoBodyRibs": 5,
+  "ValBestTwoChord": "3.48",
+  "ValBestTwoSpan": "6.75",
+  "ValRefTwoChord": "3.77",
+  "ValRefTwoSpan": "5.39",
+  "ValBestTwoVp": "96",
+  "ValBestTwoVf": "129",
+  "ValBestTwoLd": "1.03",
+  "ValBestTwoU": "0.39",
+  "ValHeavyCases": "2, 4, and 5",
+  "ValHeavyRefRibsLo": 12,
+  "ValHeavyRefRibsHi": 14,
+  "ValHeavyBestRibsLo": "three",
+  "ValHeavyBestRibsHi": "seven",
+  "ValBestRibsLo": "three",
+  "ValBestRibsHi": "seven",
+  "ValGainOneHigh": "0.8",
+  "ValGainTwoHigh": "21.1",
+  "ValRepeatMassMax": "1.8",
+  "ValBoundsTopHeld": 16,
+  "ValBoundsTopOf": 22,
+  "ValLightRefPctList": "13, 2, and 1"
+ }
+}

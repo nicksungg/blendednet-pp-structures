@@ -1,0 +1,202 @@
+{
+  "description": "$markdown-enabled$Parametrization from https://arxiv.org/html/2512.03280v1",
+  "inputs": [
+    {
+      "description": "$markdown-enabled$Specify folder where document is running. Should be root folder of repo with a .venv folder, CSV files for airfoils, and a  python scripts in a subfolder called \"point_maps",
+      "name": "Folder Path",
+      "type": "file_path",
+      "value": "C:/Users/matthewmueller/Documents/bwb_pp_ntop/"
+    },
+    {
+      "description": "$markdown-enabled$Root Chord Length",
+      "name": "C1",
+      "type": "real",
+      "units": "mm",
+      "value": 1000.0
+    },
+    {
+      "description": "$markdown-enabled$Range [0.55-0.85]",
+      "name": "C2/C1",
+      "type": "real",
+      "value": 0.72
+    },
+    {
+      "description": "$markdown-enabled$Range [0.18-0.28]",
+      "name": "C3/C1",
+      "type": "real",
+      "value": 0.2
+    },
+    {
+      "description": "$markdown-enabled$Range [0.06-0.09]",
+      "name": "C4/C1",
+      "type": "real",
+      "value": 0.07
+    },
+    {
+      "description": "$markdown-enabled$Range [0.10-0.20]",
+      "name": "B1/C1",
+      "type": "real",
+      "value": 0.15
+    },
+    {
+      "description": "$markdown-enabled$Range [0.05-0.20]",
+      "name": "B2/C1",
+      "type": "real",
+      "value": 0.12
+    },
+    {
+      "description": "$markdown-enabled$Range [0.35-0.7]",
+      "name": "B3/C1",
+      "type": "real",
+      "value": 0.5
+    },
+    {
+      "description": "$markdown-enabled$Range [0.50-0.65]",
+      "name": "X3/C1",
+      "type": "real",
+      "value": 0.57
+    },
+    {
+      "description": "$markdown-enabled$Range [40-60]",
+      "name": "S1",
+      "type": "real",
+      "units": "deg",
+      "value": 50.0
+    },
+    {
+      "description": "$markdown-enabled$Range [20-40]",
+      "name": "S3",
+      "type": "real",
+      "units": "deg",
+      "value": 29.999999999999996
+    },
+    {
+      "description": "$markdown-enabled$Knots Calibrated Air Speed (kcas)",
+      "name": "KCAS",
+      "type": "real",
+      "value": 150.0
+    },
+    {
+      "description": "$markdown-enabled$Altitude (kft)",
+      "name": "Altitude",
+      "type": "real",
+      "value": 29.999999999999996
+    },
+    {
+      "description": "$markdown-enabled$Angle of Attack",
+      "name": "AOA",
+      "type": "real",
+      "units": "deg",
+      "value": 2.0
+    },
+    {
+      "description": "$markdown-enabled$Thickness of aircraft skin for structural analysis \nRange [0.0005-0.003]",
+      "name": "Skin Thickness",
+      "type": "real",
+      "value": 0.003
+    },
+    {
+      "description": "$markdown-enabled$P3 Chord ratio for front wing spar (projects through P2 and wing box) \nRange [0.2-0.3]",
+      "name": "Front Spar Chord %",
+      "type": "real",
+      "value": 0.3
+    },
+    {
+      "description": "$markdown-enabled$P3 Chord ratio for rear spar (projects through P2 and wing box)\nRange [0.6-0.7]",
+      "name": "Rear Spar Chord %",
+      "type": "real",
+      "value": 0.6
+    },
+    {
+      "description": "$markdown-enabled$Thickness of wing spars and wingbox structures as % of root chord\nRange [0.005-0.015]",
+      "name": "Spar Thickness",
+      "type": "real",
+      "value": 0.01
+    },
+    {
+      "description": "$markdown-enabled$Number of ribs evenly spaces along each wing (P2 and P3)\nRange [4-10]",
+      "name": "# of Ribs",
+      "type": "integer",
+      "value": 7
+    },
+    {
+      "description": "$markdown-enabled$Thickness of each rib as % of root chord\nRange [0.002-0.01]",
+      "name": "Rib Thickness",
+      "type": "real",
+      "value": 0.005
+    },
+    {
+      "description": "$markdown-enabled$Distance from inner skin to cutout of the wingbox spars as % of root chord\nRange [0.02-0.035]",
+      "name": "Wingbox Cutout",
+      "type": "real",
+      "value": 0.02
+    },
+    {
+      "description": "$markdown-enabled$Number of evenly spaced ribs on the fuselage (P1)\nRange [3-9] (odd # only)",
+      "name": "# of Fuselage Ribs",
+      "type": "integer",
+      "value": 5
+    },
+    {
+      "description": "$markdown-enabled$Number of evenly spaced fuselage spars from tip to tail of P1\nRange [4-10]",
+      "name": "# of Fuselage Spars",
+      "type": "integer",
+      "value": 7
+    },
+    {
+      "description": "$markdown-enabled$Thickness of each fuselage rib / spar from inner skin as % of root chord\nRange [0.004-0.02]",
+      "name": "Fuselage Struct Thickness",
+      "type": "real",
+      "value": 0.01
+    },
+    {
+      "description": "$markdown-enabled$Chordwise or streamwise thickness of each fuselage rib or spar as % of root chord\nRange [0.002-0.01]",
+      "name": "Fuselage Struct Width",
+      "type": "real",
+      "value": 0.01
+    },
+    {
+      "description": "$markdown-enabled$Mass applied to the fe point at centroid that is rigidly connected to fuselage structures",
+      "name": "Payload Mass",
+      "type": "real",
+      "units": "g",
+      "value": 22679.6
+    },
+    {
+      "description": "$markdown-enabled$Acceleration Vector for load applied during static analysis",
+      "name": "Acceleration Vector",
+      "type": "vector",
+      "units": "mm*s^-2",
+      "value": [
+        29430.0,
+        -24500.0,
+        -49050.0
+      ]
+    },
+    {
+      "description": "$markdown-enabled$Tolerance of the initial surface mesh for the aircraft skin and structures body as % of root chord",
+      "name": "Mesh Tolerance",
+      "type": "real",
+      "value": 0.0005
+    },
+    {
+      "description": "$markdown-enabled$Set the target edge length for the remeshing of the aircraft structures as % of root chord",
+      "name": "Remesh Edge Length",
+      "type": "real",
+      "value": 0.0005
+    },
+    {
+      "description": "$markdown-enabled$Multiplier on remesh edge length parameter used for the remesh edge length on the skin FE mesh",
+      "name": "Skin Edge Length Factor",
+      "type": "real",
+      "value": 32.0
+    },
+    {
+      "description": "$markdown-enabled$Growth rate of the skin remesh [1.01-2.5]",
+      "name": "Skin Mesh Growth Rate",
+      "type": "real",
+      "value": 1.01
+    }
+  ],
+  "title": "BlendedWingBody_Example"
+}

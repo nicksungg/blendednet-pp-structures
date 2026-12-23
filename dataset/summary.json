@@ -1,0 +1,48 @@
+{
+ "analyzed_runs": 14031,
+ "training_table_runs": 13989,
+ "training_table_planforms": 1369,
+ "runs_after_training": 42,
+ "planforms": 1369,
+ "runs_by_stream": {
+  "sizing_refinement": 4620,
+  "layout_variation": 3585,
+  "load_refinement": 2886,
+  "planform_coverage": 1159,
+  "exploration": 926,
+  "search_infill": 555,
+  "sizing_variation": 268,
+  "verification": 26,
+  "external_trial": 6
+ },
+ "training_table_by_stream": {
+  "sizing_refinement": 4620,
+  "layout_variation": 3585,
+  "load_refinement": 2886,
+  "planform_coverage": 1159,
+  "exploration": 926,
+  "search_infill": 555,
+  "sizing_variation": 252,
+  "external_trial": 6
+ },
+ "failed_runs": 1658,
+ "failed_by_class": {
+  "native_crash_after_fe_model": 722,
+  "ntop_block_error": 709,
+  "scheduler_CANCELLED": 136,
+  "preemption_restart_limit": 76,
+  "worker_error": 11,
+  "scheduler_TIMEOUT": 2,
+  "segmentation_fault_core_dump_stall": 1,
+  "ntop_error": 1
+ },
+ "failed_by_block": {
+  "Mesh_55": 292,
+  "Mesh_59": 188,
+  "Profile_37": 120,
+  "Scalar Field_0": 83,
+  "Mesh_65": 13,
+  "Static Structural Result_8": 12,
+  "Profile_38": 1
+ }
+}

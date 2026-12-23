@@ -1,0 +1,247 @@
+[
+ {
+  "name": "case18_real",
+  "shape_key": "new_1e16cb6a08106609",
+  "planform": {
+   "C1_mm": 3130.565621890128,
+   "c2_over_c1": 0.6910673197358846,
+   "c3_over_c1": 0.2021849057823419,
+   "c4_over_c1": 0.0858216631505638,
+   "b1_over_c1": 0.1934469864703715,
+   "b2_over_c1": 0.1558128357864916,
+   "b3_over_c1": 0.6723478721454739,
+   "x3_over_c1": 0.5537239225115627,
+   "s1": 50.19346509128809,
+   "s3": 22.0168742351234
+  },
+  "flight": {
+   "altitude_kft": 0.0,
+   "mach": 0.5,
+   "aoa_deg": 2.958630718290806
+  },
+  "kcas_kt": 330.7392972175811,
+  "runs_at_point": 1,
+  "reference": {
+   "index": 210236,
+   "candidate_id": "30308fcf78",
+   "source": "new run (validation/results)",
+   "mass_kg": 54.77820792,
+   "u": 0.7264488257408883,
+   "payload_volume_m3": 1.086089688,
+   "fuel_volume_m3": 0.2603745461,
+   "controlling_component": "skin",
+   "k": 1.0,
+   "thickness": {
+    "skin_thickness": 0.0003,
+    "spar_thickness": 0.0008,
+    "rib_thickness": 0.0015,
+    "fuselage_struct_thickness": 0.002,
+    "fuselage_struct_width": 0.001
+   },
+   "layout": {
+    "n_of_ribs": 4.0,
+    "front_spar_chord_frac": 0.3408884832635522,
+    "rear_spar_chord_frac": 0.7432442959398031,
+    "wingbox_cutout": 0.0321309572085738,
+    "n_of_fuselage_spars": 3.0,
+    "n_of_fuselage_ribs": 3.0
+   }
+  }
+ },
+ {
+  "name": "case29_band",
+  "shape_key": "new_db1247c49b8f41ff",
+  "planform": {
+   "C1_mm": 3767.734670545906,
+   "c2_over_c1": 0.7472957299090922,
+   "c3_over_c1": 0.2707588299363851,
+   "c4_over_c1": 0.0716168937273323,
+   "b1_over_c1": 0.1689108532853424,
+   "b2_over_c1": 0.0628258592914789,
+   "b3_over_c1": 0.4831765460316091,
+   "x3_over_c1": 0.5217800160869956,
+   "s1": 53.81811173632741,
+   "s3": 30.855900216847655
+  },
+  "flight": {
+   "altitude_kft": 8.01565172150731,
+   "mach": 0.4109385728836059,
+   "aoa_deg": 8.840941533446312
+  },
+  "kcas_kt": 235.4460760633177,
+  "runs_at_point": 1,
+  "reference": {
+   "index": 205549,
+   "candidate_id": "a8e340a8c3",
+   "source": "new run (validation/results)",
+   "mass_kg": 100.1930492,
+   "u": 0.7017634331539255,
+   "payload_volume_m3": 1.751386259,
+   "fuel_volume_m3": 0.2847690219,
+   "controlling_component": "skin",
+   "k": 1.0,
+   "thickness": {
+    "skin_thickness": 0.0003,
+    "spar_thickness": 0.0008,
+    "rib_thickness": 0.0015,
+    "fuselage_struct_thickness": 0.002,
+    "fuselage_struct_width": 0.001
+   },
+   "layout": {
+    "n_of_ribs": 14.0,
+    "front_spar_chord_frac": 0.3254699067212641,
+    "rear_spar_chord_frac": 0.6596138013526798,
+    "wingbox_cutout": 0.0204204780608415,
+    "n_of_fuselage_spars": 4.0,
+    "n_of_fuselage_ribs": 11.0
+   }
+  }
+ },
+ {
+  "name": "case23_band",
+  "shape_key": "8c682b0a5f9fadf2",
+  "planform": {
+   "C1_mm": 3639.021517243236,
+   "c2_over_c1": 0.6651789017952979,
+   "c3_over_c1": 0.1943226317130029,
+   "c4_over_c1": 0.06612309535034,
+   "b1_over_c1": 0.1551501937210559,
+   "b2_over_c1": 0.0811422146856784,
+   "b3_over_c1": 0.386038436833769,
+   "x3_over_c1": 0.5555588828865439,
+   "s1": 53.20196649059653,
+   "s3": 34.252909403294325
+  },
+  "flight": {
+   "altitude_kft": 24.234445057809356,
+   "mach": 0.3300448327790946,
+   "aoa_deg": 4.663516283035278
+  },
+  "kcas_kt": 136.43192338875988,
+  "runs_at_point": 8,
+  "reference": {
+   "index": 1023,
+   "candidate_id": "288eb29cd9",
+   "source": "V12 dataset",
+   "mass_kg": 68.31337441,
+   "u": 0.1254366859650805,
+   "payload_volume_m3": 1.334871212,
+   "fuel_volume_m3": 0.1969016506,
+   "controlling_component": "skin",
+   "k": 1.0,
+   "thickness": {
+    "skin_thickness": 0.0003,
+    "spar_thickness": 0.0008,
+    "rib_thickness": 0.0015,
+    "fuselage_struct_thickness": 0.002,
+    "fuselage_struct_width": 0.001
+   },
+   "layout": {
+    "n_of_ribs": 7.0,
+    "front_spar_chord_frac": 0.25,
+    "rear_spar_chord_frac": 0.65,
+    "wingbox_cutout": 0.025,
+    "n_of_fuselage_spars": 7.0,
+    "n_of_fuselage_ribs": 5.0
+   }
+  }
+ },
+ {
+  "name": "case31_band",
+  "shape_key": "new_6478d03e888602b0",
+  "planform": {
+   "C1_mm": 3403.209945652634,
+   "c2_over_c1": 0.5899293839931489,
+   "c3_over_c1": 0.2739571526832879,
+   "c4_over_c1": 0.0738226935826242,
+   "b1_over_c1": 0.1375489506870508,
+   "b2_over_c1": 0.0759596718009561,
+   "b3_over_c1": 0.3526093323715031,
+   "x3_over_c1": 0.5708313083741814,
+   "s1": 40.29588429257274,
+   "s3": 37.84227918833494
+  },
+  "flight": {
+   "altitude_kft": 20.207693465054035,
+   "mach": 0.2457742390222847,
+   "aoa_deg": 7.567972265183926
+  },
+  "kcas_kt": 110.22254725870386,
+  "runs_at_point": 1,
+  "reference": {
+   "index": 205676,
+   "candidate_id": "880ec3bd23",
+   "source": "new run (validation/results)",
+   "mass_kg": 62.5206085,
+   "u": 0.017211255297636997,
+   "payload_volume_m3": 0.8677129025,
+   "fuel_volume_m3": 0.1707370205,
+   "controlling_component": "fuselage",
+   "k": 1.0,
+   "thickness": {
+    "skin_thickness": 0.0003,
+    "spar_thickness": 0.0008,
+    "rib_thickness": 0.0015,
+    "fuselage_struct_thickness": 0.002,
+    "fuselage_struct_width": 0.001
+   },
+   "layout": {
+    "n_of_ribs": 12.0,
+    "front_spar_chord_frac": 0.2907796122133732,
+    "rear_spar_chord_frac": 0.6889344923198224,
+    "wingbox_cutout": 0.0240943448618054,
+    "n_of_fuselage_spars": 12.0,
+    "n_of_fuselage_ribs": 7.0
+   }
+  }
+ },
+ {
+  "name": "case26_band",
+  "shape_key": "new_f2e253c750d697bf",
+  "planform": {
+   "C1_mm": 3730.878354050219,
+   "c2_over_c1": 0.6266945911571384,
+   "c3_over_c1": 0.2615158908255398,
+   "c4_over_c1": 0.0683445349987596,
+   "b1_over_c1": 0.1852961050346493,
+   "b2_over_c1": 0.1491146056447178,
+   "b3_over_c1": 0.6473352409433573,
+   "x3_over_c1": 0.605674095870927,
+   "s1": 49.14473714306951,
+   "s3": 28.661652710288763
+  },
+  "flight": {
+   "altitude_kft": 34.61654283106327,
+   "mach": 0.1603359438944608,
+   "aoa_deg": 5.523581422865391
+  },
+  "kcas_kt": 52.11542656178668,
+  "runs_at_point": 1,
+  "reference": {
+   "index": 205668,
+   "candidate_id": "2ae4808537",
+   "source": "new run (validation/results)",
+   "mass_kg": 110.1913942,
+   "u": 0.008048472349378144,
+   "payload_volume_m3": 1.644544493,
+   "fuel_volume_m3": 0.4221109675,
+   "controlling_component": "fuselage",
+   "k": 1.0,
+   "thickness": {
+    "skin_thickness": 0.0003,
+    "spar_thickness": 0.0008,
+    "rib_thickness": 0.0015,
+    "fuselage_struct_thickness": 0.002,
+    "fuselage_struct_width": 0.001
+   },
+   "layout": {
+    "n_of_ribs": 14.0,
+    "front_spar_chord_frac": 0.268092898465693,
+    "rear_spar_chord_frac": 0.6670497646555305,
+    "wingbox_cutout": 0.0148354694992303,
+    "n_of_fuselage_spars": 4.0,
+    "n_of_fuselage_ribs": 3.0
+   }
+  }
+ }
+]

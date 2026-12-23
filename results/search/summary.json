@@ -1,0 +1,27 @@
+{
+ "library_shapes": 110,
+ "rows": 5204,
+ "settings": 125,
+ "shapes_meeting_some_floor": {
+  "case18_real": 64,
+  "case29_band": 29,
+  "case23_band": 63,
+  "case31_band": 107,
+  "case26_band": 24
+ },
+ "optimum_shape_changed": {
+  "case18_real": 14,
+  "case29_band": 17,
+  "case23_band": 25,
+  "case31_band": 25,
+  "case26_band": 20
+ },
+ "optimum_settings": {
+  "case18_real": 25,
+  "case29_band": 25,
+  "case23_band": 25,
+  "case31_band": 25,
+  "case26_band": 25
+ },
+ "largest_multiple_at_optimum": 2.0
+}

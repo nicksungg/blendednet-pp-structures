@@ -1,0 +1,111 @@
+{
+ "cases": [
+  "case18_real",
+  "case28_band",
+  "case29_band",
+  "case30_band",
+  "case22_band",
+  "case23_band",
+  "case31_band",
+  "case32_band",
+  "case26_band",
+  "case27_band",
+  "case33_band",
+  "case17_real",
+  "case34_band",
+  "case35_band",
+  "case19_real",
+  "case14_real"
+ ],
+ "cells": [
+  {
+   "cell": [
+    4,
+    0,
+    0
+   ],
+   "label": "Mach 0.42-0.5, altitude 0-2.4 km, AoA 2-3.6 deg",
+   "primary": "case18_real",
+   "backup": "case28_band"
+  },
+  {
+   "cell": [
+    3,
+    1,
+    4
+   ],
+   "label": "Mach 0.34-0.42, altitude 2.4-4.8 km, AoA 8.4-10 deg",
+   "primary": "case29_band",
+   "backup": "case30_band"
+  },
+  {
+   "cell": [
+    2,
+    3,
+    1
+   ],
+   "label": "Mach 0.26-0.34, altitude 7.2-9.6 km, AoA 3.6-5.2 deg",
+   "primary": "case22_band",
+   "backup": "case23_band"
+  },
+  {
+   "cell": [
+    1,
+    2,
+    3
+   ],
+   "label": "Mach 0.18-0.26, altitude 4.8-7.2 km, AoA 6.8-8.4 deg",
+   "primary": "case31_band",
+   "backup": "case32_band"
+  },
+  {
+   "cell": [
+    0,
+    4,
+    2
+   ],
+   "label": "Mach 0.1-0.18, altitude 9.6-12 km, AoA 5.2-6.8 deg",
+   "primary": "case26_band",
+   "backup": "case27_band"
+  }
+ ],
+ "rule": {
+  "bands": {
+   "mach": [
+    0.1,
+    0.5
+   ],
+   "alt_km": [
+    0.0,
+    12.0
+   ],
+   "aoa_deg": [
+    2.0,
+    10.0
+   ]
+  },
+  "n_bands": 5,
+  "aoa": [
+   2.0,
+   10.0
+  ],
+  "ld_min": 8.0,
+  "u_sound": 0.85,
+  "u_stress": 0.6,
+  "u_repeat": 0.5,
+  "n_stressed": 2,
+  "plan_weight": 0.2,
+  "excluded": "earlier ten cases' planforms and flight points; random-run parent points; split spar planforms"
+ },
+ "extra": [
+  "case33_band",
+  "case17_real",
+  "case34_band",
+  "case35_band",
+  "case19_real",
+  "case14_real"
+ ],
+ "pool": 376,
+ "pool_planforms": 221,
+ "best_min_distance": 0.455585204
+}

@@ -1,0 +1,169 @@
+{
+  "inputs": [
+    {
+      "name": "Folder Path",
+      "type": "file_path",
+      "value": "SET_THIS_TO_THE_NOTEBOOK_FOLDER/"
+    },
+    {
+      "name": "C1",
+      "type": "real",
+      "units": "mm",
+      "value": 2933.705983683467
+    },
+    {
+      "name": "C2/C1",
+      "type": "real",
+      "value": 0.8379141762852669
+    },
+    {
+      "name": "C3/C1",
+      "type": "real",
+      "value": 0.2203675803914666
+    },
+    {
+      "name": "C4/C1",
+      "type": "real",
+      "value": 0.0631239691749215
+    },
+    {
+      "name": "B1/C1",
+      "type": "real",
+      "value": 0.1590907993726432
+    },
+    {
+      "name": "B2/C1",
+      "type": "real",
+      "value": 0.0889748421031981
+    },
+    {
+      "name": "B3/C1",
+      "type": "real",
+      "value": 0.4644655864220112
+    },
+    {
+      "name": "X3/C1",
+      "type": "real",
+      "value": 0.5610402422957123
+    },
+    {
+      "name": "S1",
+      "type": "real",
+      "units": "deg",
+      "value": 58.028415739536285
+    },
+    {
+      "name": "S3",
+      "type": "real",
+      "units": "deg",
+      "value": 21.94995963945985
+    },
+    {
+      "name": "KCAS",
+      "type": "real",
+      "value": 110.22254725870386
+    },
+    {
+      "name": "Altitude",
+      "type": "real",
+      "value": 20.207693465054035
+    },
+    {
+      "name": "AOA",
+      "type": "real",
+      "units": "deg",
+      "value": 7.567972265183926
+    },
+    {
+      "name": "Skin Thickness",
+      "type": "real",
+      "value": 0.0003
+    },
+    {
+      "name": "Front Spar Chord %",
+      "type": "real",
+      "value": 0.2939421436749398
+    },
+    {
+      "name": "Rear Spar Chord %",
+      "type": "real",
+      "value": 0.6163794327527286
+    },
+    {
+      "name": "Spar Thickness",
+      "type": "real",
+      "value": 0.0008
+    },
+    {
+      "name": "# of Ribs",
+      "type": "integer",
+      "value": 4
+    },
+    {
+      "name": "Rib Thickness",
+      "type": "real",
+      "value": 0.0015
+    },
+    {
+      "name": "Wingbox Cutout",
+      "type": "real",
+      "value": 0.0122696892917156
+    },
+    {
+      "name": "# of Fuselage Ribs",
+      "type": "integer",
+      "value": 5
+    },
+    {
+      "name": "# of Fuselage Spars",
+      "type": "integer",
+      "value": 5
+    },
+    {
+      "name": "Fuselage Struct Thickness",
+      "type": "real",
+      "value": 0.002
+    },
+    {
+      "name": "Fuselage Struct Width",
+      "type": "real",
+      "value": 0.001
+    },
+    {
+      "name": "Payload Mass",
+      "type": "real",
+      "units": "g",
+      "value": 70000.0
+    },
+    {
+      "name": "Acceleration Vector",
+      "type": "vector",
+      "units": "mm*s^-2",
+      "value": [
+        29430.0,
+        -24525.0,
+        -49050.0
+      ]
+    },
+    {
+      "name": "Mesh Tolerance",
+      "type": "real",
+      "value": 0.0005
+    },
+    {
+      "name": "Remesh Edge Length",
+      "type": "real",
+      "value": 0.0005
+    },
+    {
+      "name": "Skin Edge Length Factor",
+      "type": "real",
+      "value": 32.0
+    },
+    {
+      "name": "Skin Mesh Growth Rate",
+      "type": "real",
+      "value": 1.1
+    }
+  ]
+}
